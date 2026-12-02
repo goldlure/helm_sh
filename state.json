@@ -1,8 +1,8 @@
 {
   "Helm": "https://helm.sh/blog/helm-v3-end-of-life",
-  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach",
-  "The Hacker News": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates",
+  "The Hacker News": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
   "Aqua Security": "https://www.aquasec.com/blog/artex-runtime-security-ai-attacks",
   "Krebs on Security": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud",
-  "StepSecurity": "https://www.stepsecurity.io/blog/wfx-loot-campaign-update-30-november-2026"
+  "StepSecurity": "https://www.stepsecurity.io/blog/developer-github-cicd-cloud-attack-path"
 }
