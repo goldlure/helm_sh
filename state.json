@@ -1,8 +1,8 @@
 {
   "Helm": "https://helm.sh/blog/helm-v3-end-of-life",
-  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates",
-  "The Hacker News": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+  "Bleeping Computer": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync",
+  "The Hacker News": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
   "Aqua Security": "https://www.aquasec.com/blog/artex-runtime-security-ai-attacks",
-  "Krebs on Security": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud",
-  "StepSecurity": "https://www.stepsecurity.io/blog/developer-github-cicd-cloud-attack-path"
+  "Krebs on Security": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms",
+  "StepSecurity": "https://www.stepsecurity.io/blog/trojanpony-fake-ai-agent-skill-forks-analysis"
 }
