@@ -1,8 +1,8 @@
 {
   "Helm": "https://helm.sh/blog/helm-v3-end-of-life",
-  "Bleeping Computer": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync",
-  "The Hacker News": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads",
+  "The Hacker News": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
   "Aqua Security": "https://www.aquasec.com/blog/artex-runtime-security-ai-attacks",
   "Krebs on Security": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms",
-  "StepSecurity": "https://www.stepsecurity.io/blog/trojanpony-fake-ai-agent-skill-forks-analysis"
+  "StepSecurity": "https://www.stepsecurity.io/blog/cve-2026-85259-gemini-cli-triage-flaw-lets-issue-authors-run-code-in-github-actions"
 }
