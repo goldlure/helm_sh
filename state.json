@@ -1,8 +1,8 @@
 {
   "Helm": "https://helm.sh/blog/helm-v3-end-of-life",
-  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers",
-  "The Hacker News": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks",
+  "The Hacker News": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
   "Aqua Security": "https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases",
   "Krebs on Security": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms",
-  "StepSecurity": "https://www.stepsecurity.io/blog/miou-malicious-mcp-servers-after-disclosure"
+  "StepSecurity": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline"
 }
