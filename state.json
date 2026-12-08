@@ -1,8 +1,8 @@
 {
-  "Helm": "https://helm.sh/blog/helm-v3-end-of-life",
-  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks",
-  "The Hacker News": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-  "Aqua Security": "https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases",
+  "Helm": "https://helm.sh/blog/security-release-v4.3.3-v3.22.2",
+  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins",
+  "The Hacker News": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+  "Aqua Security": "https://www.aquasec.com/blog/post-quantum-cryptography-how-do-you-know-where-your-cloud-workloads-are-exposed",
   "Krebs on Security": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms",
   "StepSecurity": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline"
 }
