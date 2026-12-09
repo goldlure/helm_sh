@@ -1,8 +1,8 @@
 {
   "Helm": "https://helm.sh/blog/security-release-v4.3.3-v3.22.2",
-  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins",
-  "The Hacker News": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services",
+  "The Hacker News": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
   "Aqua Security": "https://www.aquasec.com/blog/post-quantum-cryptography-how-do-you-know-where-your-cloud-workloads-are-exposed",
-  "Krebs on Security": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms",
+  "Krebs on Security": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day",
   "StepSecurity": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline"
 }
