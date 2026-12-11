@@ -1,8 +1,8 @@
 {
   "Helm": "https://helm.sh/blog/security-release-v4.3.3-v3.22.2",
-  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services",
-  "The Hacker News": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-  "Aqua Security": "https://www.aquasec.com/blog/post-quantum-cryptography-how-do-you-know-where-your-cloud-workloads-are-exposed",
+  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls",
+  "The Hacker News": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+  "Aqua Security": "https://www.aquasec.com/blog/ai-agent-security-runtime-control",
   "Krebs on Security": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day",
-  "StepSecurity": "https://www.stepsecurity.io/blog/hashicorp-ci-bot-compromise-timeline"
+  "StepSecurity": "https://www.stepsecurity.io/blog/zotero-mcp-server-pypi-compromised"
 }
