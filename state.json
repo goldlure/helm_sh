@@ -1,8 +1,8 @@
 {
   "Helm": "https://helm.sh/blog/security-release-v4.3.3-v3.22.2",
-  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed",
-  "The Hacker News": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
+  "The Hacker News": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
   "Aqua Security": "https://www.aquasec.com/blog/runtime-security-evaluation-ai",
   "Krebs on Security": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
-  "StepSecurity": "https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce"
+  "StepSecurity": "https://www.stepsecurity.io/blog/redis-ci-account-compromise-timeline"
 }
