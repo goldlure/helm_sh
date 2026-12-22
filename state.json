@@ -1,8 +1,8 @@
 {
   "Helm": "https://helm.sh/blog/security-release-v4.3.3-v3.22.2",
-  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users",
-  "The Hacker News": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft",
+  "The Hacker News": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
   "Aqua Security": "https://www.aquasec.com/blog/runtime-security-evaluation-ai",
   "Krebs on Security": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge",
-  "StepSecurity": "https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack"
+  "StepSecurity": "https://www.stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer"
 }
