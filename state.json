@@ -1,8 +1,8 @@
 {
   "Helm": "https://helm.sh/blog/security-release-v4.3.3-v3.22.2",
   "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
-  "The Hacker News": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+  "The Hacker News": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
   "Aqua Security": "https://www.aquasec.com/blog/runtime-security-evaluation-ai",
   "Krebs on Security": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge",
-  "StepSecurity": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack"
+  "StepSecurity": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"
 }
