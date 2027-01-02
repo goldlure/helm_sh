@@ -1,8 +1,8 @@
 {
   "Helm": "https://helm.sh/blog/security-release-v4.3.3-v3.22.2",
-  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies",
-  "The Hacker News": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+  "Bleeping Computer": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026",
+  "The Hacker News": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
   "Aqua Security": "https://www.aquasec.com/blog/runtime-security-evaluation-ai",
   "Krebs on Security": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com",
-  "StepSecurity": "https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns"
+  "StepSecurity": "https://www.stepsecurity.io/blog/dagster-supply-chain-attack"
 }
